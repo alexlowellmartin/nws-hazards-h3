@@ -1,3 +1,5 @@
+> Archived 2026-12. Stale: no recent work and nothing flagged reusable (projects review with Alex, 2026-12-13).
+
 <!--fused:preview-->
 <p align="center"><img src="https://github.com/alexlowellmartin/nws-hazards-udf/blob/main/nws_hazard_preview.png" width="600" alt="UDF preview image"></p>
 
